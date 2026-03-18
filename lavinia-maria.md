@@ -1,0 +1,1 @@
+lavinia linda , fofa , exemplar e civilizada (a bia é completamente Irregular,questionavel e Incivil)
